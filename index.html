@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Research 101 Q &amp; A</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Looping Background Video -->
+  <div class="bg-layer" aria-hidden="true">
+    <video id="bgVideo" class="bg-video" autoplay loop muted playsinline>
+      <source src="background%20design.mp4" type="video/mp4" />
+    </video>
+    <div class="bg-overlay"></div>
+  </div>
+
+  <!-- Decorative Memphis Vectors from PPTX Template -->
+  <div class="memphis-decor" aria-hidden="true">
+    <!-- Top-left X sparkle (image6.svg) -->
+    <svg class="m-shape m-cross-tl" viewBox="0 0 1544.6 1544.6">
+      <path fill="#000000" d="M1394.04 301.85L1242.73 150.54 879.29 513.99 879.29 0 665.3 0 665.3 513.99 301.85 150.54 150.55 301.85 513.99 665.3 0 665.3 0 879.28 513.99 879.28 150.55 1242.73 301.85 1394.04 665.3 1030.59 665.3 1544.58 879.29 1544.58 879.29 1030.59 1240.26 1391.56 1242.73 1394.04 1394.04 1242.73 1030.59 879.28 1544.59 879.28 1544.59 665.3 1030.59 665.3z"/>
+    </svg>
+
+    <!-- Top-right Lime Quarter Arc (image4.svg rotated) -->
+    <svg class="m-shape m-arc-tr" viewBox="0 0 185.2 188.8">
+      <path fill="#c1ff72" d="M69.29,101.82C51.58,84.11,28.04,74.36,3,74.36V3c91.19,0,165.11,73.92,165.11,165.11H96.75C96.75,143.07,87,119.53,69.29,101.82z"/>
+      <path fill="#000000" d="M185.17,188.8c0-38.08-12.9-73.13-34.56-101.06C122.06,35.51,66.6,0,3,0C1.34,0,0,1.34,0,3v71.36c0,1.66,1.34,3,3,3c5.79,0,11.5,0.55,17.06,1.61v16.08c19.97,0,38.98,6.23,54.85,17.73c12.2,15.79,18.84,35.05,18.84,55.34c0,1.66,1.34,3,3,3h15.4c1.1,5.77,1.66,11.68,1.66,17.69H185.17z M71.41,99.7C53.85,82.14,30.72,72.16,6,71.41V6.03C93.01,7.62,163.49,78.1,165.08,165.11H99.7C98.95,140.39,88.98,117.26,71.41,99.7z"/>
+    </svg>
+
+    <!-- Bottom-left Blue Quarter Arc (image2.svg) -->
+    <svg class="m-shape m-arc-bl" viewBox="0 0 185.2 188.8">
+      <path fill="#5271ff" d="M69.29,101.82C51.58,84.11,28.04,74.36,3,74.36V3c91.19,0,165.11,73.92,165.11,165.11H96.75C96.75,143.07,87,119.53,69.29,101.82z"/>
+      <path fill="#000000" d="M185.17,188.8c0-38.08-12.9-73.13-34.56-101.06C122.06,35.51,66.6,0,3,0C1.34,0,0,1.34,0,3v71.36c0,1.66,1.34,3,3,3c5.79,0,11.5,0.55,17.06,1.61v16.08c19.97,0,38.98,6.23,54.85,17.73c12.2,15.79,18.84,35.05,18.84,55.34c0,1.66,1.34,3,3,3h15.4c1.1,5.77,1.66,11.68,1.66,17.69H185.17z M71.41,99.7C53.85,82.14,30.72,72.16,6,71.41V6.03C93.01,7.62,163.49,78.1,165.08,165.11H99.7C98.95,140.39,88.98,117.26,71.41,99.7z"/>
+    </svg>
+
+    <!-- Mid-right Cobalt Cross (image8.svg) -->
+    <svg class="m-shape m-cross-mr" viewBox="0 0 1544.6 1544.6">
+      <path fill="#5271ff" d="M1394.04 301.85L1242.73 150.54 879.29 513.99 879.29 0 665.3 0 665.3 513.99 301.85 150.54 150.55 301.85 513.99 665.3 0 665.3 0 879.28 513.99 879.28 150.55 1242.73 301.85 1394.04 665.3 1030.59 665.3 1544.58 879.29 1544.58 879.29 1030.59 1240.26 1391.56 1242.73 1394.04 1394.04 1242.73 1030.59 879.28 1544.59 879.28 1544.59 665.3 1030.59 665.3z"/>
+    </svg>
+
+    <!-- Bottom-right Lime Zigzag (image10.svg) -->
+    <svg class="m-shape m-zig-br" viewBox="2.5 102.7 495.0 294.8">
+      <path fill="#c1ff72" d="M13.4,167.9L162.7,113L207.5,235l92.9-34.1c0,0,34.9,95,34.9,95 l130.8-48.1l21,57.1l-187.9,69.1l-34.9-95l-92.9,34.1L126.6,191l-92.2,33.9L13.4,167.9z"/>
+      <path fill="#000000" d="M470,311.1l17.2-6.3l-21-57.1l-130.8,48.1c0,0-34.9-95-34.9-95L207.5,235 L162.7,113L13.4,167.9l6.3,17.2l132.1-48.6l44.9,122.1l92.9-34.1l34.9,95l130.8-48.1L470,311.1z M12.1,187.8l-9.6,3.5l21,57.1 l92.2-33.9l44.9,122.1l92.9-34.1l34.9,95l187.9-69.1l-3.5-9.6l24.7-9.1l-26.5-72.2l-130.8,48.1l-34.9-95l-92.9,34.2l-44.9-122.1 L3,163.1L12.1,187.8z"/>
+    </svg>
+  </div>
+
+  <!-- Top Bar -->
+  <header class="topbar">
+    <div class="brand" id="brandHome" role="button" tabindex="0" title="Go to Intro">
+      <span class="brand-badge">Q&amp;A</span>
+      <span class="brand-title">RESEARCH 101 Q &amp; A</span>
+    </div>
+
+    <div class="topbar-actions">
+      <!-- Persistent Huss Huss Audio Controller -->
+      <div class="audio-pill" id="hussController">
+        <button type="button" class="btn-audio primary-audio" id="hussPlayBtn" title="Play / Pause huss_huss.mp3">
+          <span id="hussPlayIcon">🔊</span>
+          <span id="hussPlayLabel">HUSS HUSS</span>
+        </button>
+        <button type="button" class="btn-audio hidden" id="hussPauseBtn" title="Pause / Resume">
+          <span id="hussPauseIcon">⏸</span>
+          <span id="hussPauseLabel">Pause</span>
+        </button>
+        <button type="button" class="btn-audio hidden" id="hussMuteBtn" title="Mute / Unmute">
+          <span id="hussMuteIcon">🔇</span>
+          <span id="hussMuteLabel">Mute</span>
+        </button>
+        <span class="eq-bars hidden" id="hussEq" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+      </div>
+
+      <button type="button" class="btn-memphis-sm" id="navRulesBtn">RULES</button>
+    </div>
+  </header>
+
+  <!-- Main Stage Container -->
+  <main class="stage">
+    <!-- SCREEN 1: INTRO -->
+    <section class="screen active" id="introScreen" aria-label="Intro">
+      <div class="memphis-board orange-board hero-board">
+        <!-- Decorative Star Sparkle (image12.svg) -->
+        <svg class="board-sparkle sparkle-lime" viewBox="0 0 209.2 348.8" aria-hidden="true">
+          <path fill="#c1ff72" d="M170.49,169.43c-73.53,42.1-83.74,166.43-83.74,166.43S76.53,211.53,3,169.43C76.53,127.34,86.74,3,86.74,3S96.96,127.34,170.49,169.43z"/>
+          <path fill="#000000" d="M207.99,193.13c-56.05-34.3-74.12-116.91-79.26-150.4c-0.32-2.1-3.34-2.1-3.66,0c-1.87,12.17-5.45,30.83-11.94,51.3c-3.66-8.44-6.7-16.72-9.19-24.4C92.41,34.01,89.76,3.06,89.73,2.75C89.61,1.2,88.31,0,86.74,0c-1.56,0-2.86,1.2-2.99,2.75c-0.03,0.31-2.68,31.26-14.2,66.88c-10.55,32.61-30.92,75.95-68.04,97.2C0.58,167.36,0,168.36,0,169.43s0.58,2.07,1.51,2.6c37.12,21.25,57.49,64.59,68.04,97.2c11.53,35.62,14.18,66.57,14.2,66.88C83.88,337.67,85.18,338.86,86.75,338.86s2.86-1.2,2.99-2.75c0.03-0.31,2.63-30.84,13.99-66.21c12.71,29.75,18.71,59.67,21.34,76.77c0.32,2.1,3.34,2.1,3.66,0c5.14-33.49,23.21-116.1,79.26-150.4C209.16,195.55,209.16,193.85,207.99,193.13z M86.74,314.14c-2.16-12.36-5.73-28.93-11.44-46.63c-10.47-32.4-30.42-75.1-66.5-98.08c36.08-22.98,56.03-65.68,66.5-98.08c5.72-17.69,9.28-34.26,11.44-46.63c2.16,12.36,5.73,28.93,11.44,46.63c10.47,32.4,30.42,75.1,66.5,98.08c-36.08,22.97-56.03,65.68-66.5,98.08C92.47,285.2,88.9,301.77,86.74,314.14z"/>
+        </svg>
+
+        <div class="memphis-tag lime-tag">INTERACTIVE TRIVIA SHOW</div>
+        <h1 class="display-title">RESEARCH 101 Q &amp; A</h1>
+
+        <div class="white-box hero-white-box">
+          <p class="hero-subtitle intro-only-subtitle">Research Paper Writing &amp; Publication — Easy to Tough</p>
+        </div>
+
+        <div class="hero-actions">
+          <button type="button" class="btn-pill lime-pill btn-xl" id="introNextBtn">
+            VIEW RULES &amp; START <span aria-hidden="true">→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 2: RULES -->
+    <section class="screen" id="rulesScreen" aria-label="Rules">
+      <div class="memphis-board orange-board">
+        <div class="board-header-row">
+          <div>
+            <div class="memphis-tag gold-tag">BEFORE WE BEGIN</div>
+            <h2 class="display-title sm">SESSION RULES</h2>
+          </div>
+
+          <div class="rules-sound-box">
+            <div class="rules-audio-group">
+              <button type="button" class="btn-pill gold-pill" id="rulesHussBtn">
+                <span id="rulesHussIcon">🔊</span>
+                <span id="rulesHussText">PLAY HUSS HUSS SOUND</span>
+              </button>
+              <div class="inline-audio-controls hidden" id="rulesHussControls">
+                <button type="button" class="btn-pill white-pill btn-compact" id="rulesPauseBtn">⏸ Pause</button>
+                <button type="button" class="btn-pill white-pill btn-compact" id="rulesMuteBtn">🔇 Mute</button>
+              </div>
+            </div>
+
+            <div class="rules-audio-group">
+              <button type="button" class="btn-pill blue-pill" id="rulesAudio2Btn">
+                <span id="rulesAudio2Icon">🔊</span>
+                <span id="rulesAudio2Text">AUDIO 2: CHALIYE SHURU KARTE HAI</span>
+              </button>
+              <div class="inline-audio-controls hidden" id="rulesAudio2Controls">
+                <button type="button" class="btn-pill white-pill btn-compact" id="rulesAudio2PauseBtn">⏸ Pause</button>
+                <button type="button" class="btn-pill white-pill btn-compact" id="rulesAudio2MuteBtn">🔇 Mute</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <ol class="rules-list" id="rulesList"></ol>
+
+        <div class="board-footer">
+          <button type="button" class="btn-pill white-pill" id="rulesBackBtn">
+            <span aria-hidden="true">←</span> BACK TO INTRO
+          </button>
+          <button type="button" class="btn-pill lime-pill btn-lg" id="rulesStartBtn">
+            START QUIZ (Q1) <span aria-hidden="true">→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 3: QUIZ -->
+    <section class="screen" id="quizScreen" aria-label="Quiz">
+      <div class="memphis-board orange-board quiz-board">
+        <!-- Top Quiz Title Banner (mirrors "QUIZ NUMBER 3" from PPTX) -->
+        <div class="quiz-top-row">
+          <div class="quiz-heading-group">
+            <h2 class="quiz-number-heading" id="qCounter">QUIZ NUMBER 1 OF 16</h2>
+            <div class="quiz-sub-pills">
+              <span class="mini-pill lime-fill" id="qDifficulty">Easy</span>
+              <span class="mini-pill white-fill" id="qOrigNum">PDF #1</span>
+            </div>
+          </div>
+          <button type="button" class="btn-pill white-pill btn-compact" id="resetQuestionBtn" title="Hide options and reset this question">
+            ↺ RESET Q
+          </button>
+        </div>
+
+        <!-- Stepper Dots -->
+        <div class="stepper" id="questionStepper" aria-label="Question navigation"></div>
+
+        <!-- Question White Box (matches PPTX Group 8 + Group 5 + Star Sparkle) -->
+        <div class="question-box-wrap">
+          <svg class="q-sparkle" viewBox="0 0 209.2 348.8" aria-hidden="true">
+            <path fill="#c1ff72" d="M170.49,169.43c-73.53,42.1-83.74,166.43-83.74,166.43S76.53,211.53,3,169.43C76.53,127.34,86.74,3,86.74,3S96.96,127.34,170.49,169.43z"/>
+            <path fill="#000000" d="M207.99,193.13c-56.05-34.3-74.12-116.91-79.26-150.4c-0.32-2.1-3.34-2.1-3.66,0c-1.87,12.17-5.45,30.83-11.94,51.3c-3.66-8.44-6.7-16.72-9.19-24.4C92.41,34.01,89.76,3.06,89.73,2.75C89.61,1.2,88.31,0,86.74,0c-1.56,0-2.86,1.2-2.99,2.75c-0.03,0.31-2.68,31.26-14.2,66.88c-10.55,32.61-30.92,75.95-68.04,97.2C0.58,167.36,0,168.36,0,169.43s0.58,2.07,1.51,2.6c37.12,21.25,57.49,64.59,68.04,97.2c11.53,35.62,14.18,66.57,14.2,66.88C83.88,337.67,85.18,338.86,86.75,338.86s2.86-1.2,2.99-2.75c0.03-0.31,2.63-30.84,13.99-66.21c12.71,29.75,18.71,59.67,21.34,76.77c0.32,2.1,3.34,2.1,3.66,0c5.14-33.49,23.21-116.1,79.26-150.4C209.16,195.55,209.16,193.85,207.99,193.13z M86.74,314.14c-2.16-12.36-5.73-28.93-11.44-46.63c-10.47-32.4-30.42-75.1-66.5-98.08c36.08-22.98,56.03-65.68,66.5-98.08c5.72-17.69,9.28-34.26,11.44-46.63c2.16,12.36,5.73,28.93,11.44,46.63c10.47,32.4,30.42,75.1,66.5,98.08c-36.08,22.97-56.03,65.68-66.5,98.08C92.47,285.2,88.9,301.77,86.74,314.14z"/>
+          </svg>
+          <div class="white-box question-white-box">
+            <h3 class="question-text" id="questionText"></h3>
+          </div>
+        </div>
+
+        <!-- Stage 1 Prompt: Reveal Options -->
+        <div class="reveal-stage" id="revealStage">
+          <button type="button" class="btn-pill lime-pill btn-reveal" id="revealOptionsBtn">
+            <span>SHOW OPTIONS</span>
+            <span class="key-hint">PRESS SPACE / → OR CLICK</span>
+          </button>
+        </div>
+
+        <!-- Stage 2: Options Grid (Hidden until pressed) -->
+        <div class="options-grid hidden" id="optionsGrid"></div>
+
+        <!-- Feedback Banner (Correct / Explanation) -->
+        <div class="feedback-banner hidden" id="feedbackBanner">
+          <div class="feedback-head">
+            <span class="feedback-badge" id="feedbackBadge">✓ CORRECT!</span>
+            <button type="button" class="btn-pill white-pill btn-compact" id="replayAnswerVideoBtn">▶ REPLAY VIDEO</button>
+          </div>
+          <p class="feedback-why" id="feedbackWhy"></p>
+        </div>
+
+        <!-- Navigation Footer -->
+        <div class="board-footer quiz-footer">
+          <button type="button" class="btn-pill white-pill" id="prevQuestionBtn">
+            <span aria-hidden="true">←</span> PREVIOUS QUESTION
+          </button>
+          <button type="button" class="btn-pill blue-pill" id="nextQuestionBtn">
+            NEXT QUESTION <span aria-hidden="true">→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 4: END / CELEBRATION -->
+    <section class="screen" id="endScreen" aria-label="Quiz Complete">
+      <div class="memphis-board orange-board end-board">
+        <div class="memphis-tag green-tag">SESSION COMPLETE!</div>
+        <h2 class="display-title">ALL QUESTIONS DONE!</h2>
+
+        <div class="white-box hero-white-box">
+          <p class="hero-subtitle">Rule #3 Lifted: Huss Huss Huss is now officially allowed!</p>
+          <div class="hero-stats" id="endStats"></div>
+        </div>
+
+        <div class="end-huss-panel">
+          <button type="button" class="btn-pill gold-pill btn-xl" id="endHussBtn">
+            <span id="endHussIcon">🎉</span>
+            <span id="endHussText">PLAY HUSS HUSS SOUND</span>
+          </button>
+          <div class="inline-audio-controls hidden" id="endHussControls">
+            <button type="button" class="btn-pill white-pill btn-compact" id="endPauseBtn">⏸ Pause</button>
+            <button type="button" class="btn-pill white-pill btn-compact" id="endMuteBtn">🔇 Mute</button>
+          </div>
+        </div>
+
+        <div class="board-footer">
+          <button type="button" class="btn-pill white-pill" id="endReviewBtn">
+            <span aria-hidden="true">←</span> REVIEW QUESTIONS
+          </button>
+          <button type="button" class="btn-pill lime-pill" id="endRestartBtn">
+            RESTART QUIZ ↺
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- REACTION VIDEO MODAL -->
+  <div class="modal-backdrop hidden" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle">
+    <div class="modal-card" id="videoModalCard">
+      <div class="modal-header">
+        <div class="modal-status-group">
+          <span class="modal-status-pill" id="videoStatusPill">✓ CORRECT!</span>
+          <h3 class="modal-title" id="videoModalTitle">Option B Selected</h3>
+        </div>
+        <button type="button" class="btn-close" id="closeVideoModalBtn" title="Close (Esc)">✕</button>
+      </div>
+
+      <div class="video-frame">
+        <video id="reactionVideo" playsinline></video>
+      </div>
+
+      <div class="modal-controls">
+        <div class="control-group">
+          <button type="button" class="btn-pill white-pill btn-compact" id="videoPlayPauseBtn">
+            <span id="videoPlayPauseIcon">⏸</span>
+            <span id="videoPlayPauseLabel">Pause</span>
+          </button>
+          <button type="button" class="btn-pill white-pill btn-compact" id="videoMuteBtn">
+            <span id="videoMuteIcon">🔇</span>
+            <span id="videoMuteLabel">Mute</span>
+          </button>
+          <button type="button" class="btn-pill gold-pill btn-compact" id="videoReplayBtn">
+            ↺ Replay
+          </button>
+        </div>
+        <button type="button" class="btn-pill lime-pill" id="videoContinueBtn">
+          CONTINUE <span aria-hidden="true">→</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hidden Audio Elements -->
+  <audio id="hussAudio" src="huss_huss.mp3" preload="auto"></audio>
+  <audio id="audio2" src="chaliye-shuru-karte-hai_jD4Gwwq.mp3" preload="auto"></audio>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
